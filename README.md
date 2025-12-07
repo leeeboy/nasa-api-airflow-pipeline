@@ -13,16 +13,6 @@ The pipeline automatically runs **daily** and stores each APOD entry (title, exp
 - Fully automated Airflow DAG with task dependencies
 - Works with **Astro CLI (local Airflow development)**
 
-## Project Structure
-
-```
-.
-├── dags/
-│   └── etl.py
-├── docker-compose.yml
-├── README.md
-└── ...
-```
 
 ## Requirements
 
